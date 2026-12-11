@@ -1,0 +1,119 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #020e1a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 25px;
+    background-color: #ffffff;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    min-height: 80vh;
+    padding: 40px;
+}
+
+.profile img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.intro {
+    max-width: 500px;
+}
+
+.intro h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.intro h2 {
+    color: #00bfff;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00bfff;
+    color: black;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.section {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 30px;
+}
+
+.section h1 {
+    color: #00bfff;
+    margin-bottom: 25px;
+}
+
+/* Other pages */
+
+.content {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 30px;
+}
+
+.content h1 {
+    color: #00bfff;
+    margin-bottom: 25px;
+}
+
+.content p,
+.content li {
+    font-size: 18px;
+    line-height: 2;
+}
+
+.project {
+    background-color: #1b2838;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+
+
